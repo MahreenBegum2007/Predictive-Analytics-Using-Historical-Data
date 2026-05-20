@@ -1,0 +1,114 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Predictive Analytics Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+      <h2>Predictive Analytics</h2>
+
+      <ul>
+        <li>Dashboard</li>
+        <li>Forecast</li>
+        <li>Historical Data</li>
+        <li>Reports</li>
+        <li>Insights</li>
+      </ul>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+      <div class="header">
+        <h1>Predictive Analytics Using Historical Data</h1>
+        <p>Forecast future trends using historical datasets</p>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="cards">
+
+        <div class="card">
+          <h3>Total Records</h3>
+          <p id="records">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Predicted Revenue</h3>
+          <p id="prediction">₹0</p>
+        </div>
+
+        <div class="card">
+          <h3>Accuracy</h3>
+          <p id="accuracy">0%</p>
+        </div>
+
+        <div class="card">
+          <h3>Growth Trend</h3>
+          <p id="trend">-</p>
+        </div>
+
+      </div>
+
+      <!-- Charts -->
+      <div class="charts">
+
+        <div class="chart-box">
+          <h2>Historical Revenue</h2>
+          <canvas id="historyChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+          <h2>Predicted Forecast</h2>
+          <canvas id="forecastChart"></canvas>
+        </div>
+
+      </div>
+
+      <!-- Table -->
+      <div class="table-section">
+
+        <h2>Historical Dataset</h2>
+
+        <table>
+
+          <thead>
+            <tr>
+              <th>Month</th>
+              <th>Revenue</th>
+              <th>Expenses</th>
+              <th>Profit</th>
+            </tr>
+          </thead>
+
+          <tbody id="tableBody">
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
